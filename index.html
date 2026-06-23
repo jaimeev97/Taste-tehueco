@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="stylesheet" href="/style.css">
+  </head>
+
+  <body>
+    <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiniela - Taste Tehueco</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #0b0f19;
+            color: #ffffff;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: #121824;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,255,255,0.2);
+            border: 1px solid #1f293d;
+        }
+        h1 {
+            text-align: center;
+            color: #ffcc00;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+        }
+        h2 {
+            text-align: center;
+            color: #00ffcc;
+            font-size: 1.2rem;
+            margin-top: 0;
+            margin-bottom: 25px;
+        }
+        .user-info {
+            margin-bottom: 25px;
+        }
+        .user-info label {
+            display: block;
+            margin-bottom: 5px;
+            color: #a0aec0;
+        }
+        .user-info input {
+            width: 100%;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #2d3748;
+            background: #1a202c;
+            color: #fff;
+            box-sizing: border-box;
+        }
+        .carrera {
+            background: #1a202c;
+            border-left: 5px solid #ff3366;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 0 8px 8px 0;
+        }
+        .carrera-header {
+            font-weight: bold;
+            color: #ff3366;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+        }
+        .opciones {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .opcion {
+            display: flex;
+            align-items: center;
+            background: #2d3748;
+            padding: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .opcion:hover {
+            background: #4a5568;
+        }
+        .opcion input {
+            margin-right: 15px;
+            transform: scale(1.2);
+        }
+        button {
+            width: 100%;
+            background: #25d366;
+            color: white;
+            border: none;
+            padding: 15px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: background 0.3s;
+        }
+        button:hover {
+            background: #128c7e;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Taste Tehueco</h1>
+    <h2>Quiniela 24 de Junio</h2>
+
+    <form id="quinielaForm">
+        <div class="user-info">
+            <label for="nombre">Nombre del Participante:</label>
+            <input type="text" id="nombre" required placeholder="Ingresa tu nombre completo">
+        </div>
+
+        <div class="carrera">
+            <div class="carrera-header"><span>Carrera 1 - 3:00 PM</span> <span>100 Varas</span></div>
+            <div class="opciones">
+                <label class="opcion"><input type="radio" name="c1" value="La Chapita" required> La Chapita (C. Los Chapitos)</label>
+                <label class="opcion"><input type="radio" name="c1" value="La Tomasa"> La Tomasa (C. Los Novatos)</label>
+            </div>
+        </div>
+
+        <div class="carrera">
+            <div class="carrera-header"><span>Carrera 2 - 3:30 PM</span> <span>100 Mts</span></div>
+            <div class="opciones">
+                <label class="opcion"><input type="radio" name="c2" value="La Coneja" required> La Coneja (C. Los Amigos)</label>
+                <label class="opcion"><input type="radio" name="c2" value="El Regalo"> El Regalo (C. CR)</label>
+            </div>
+        </div>
+
+        <div class="carrera">
+            <div class="carrera-header"><span>Carrera 3 - 4:00 PM</span> <span>120 Mts</span></div>
+            <div class="opciones">
+                <label class="opcion"><input type="radio" name="c3" value="El Pirigüete" required> El Pirigüete (C. Bamicori)</label>
+                <label class="opcion"><input type="radio" name="c3" value="El Indio"> El Indio (C. Ivan Lopez)</label>
+            </div>
+        </div>
+
+        <div class="carrera">
+            <div class="carrera-header"><span>Carrera 4 - 4:30 PM</span> <span>130 Mts</span></div>
+            <div class="opciones">
+                <label class="opcion"><input type="radio" name="c4" value="El Venado" required> El Venado (C. Paco Ranger)</label>
+                <label class="opcion"><input type="radio" name="c4" value="La Naranja"> La Naranja (C. La Bajada del Monte)</label>
+            </div>
+        </div>
+
+        <div class="carrera">
+            <div class="carrera-header"><span>Carrera 5 - 5:00 PM</span> <span>130 Mts</span></div>
+            <div class="opciones">
+                <label class="opcion"><input type="radio" name="c5" value="Mora Pastel" required> Mora Pastel (C. Paco Ranger)</label>
+                <label class="opcion"><input type="radio" name="c5" value="El Cuervito"> El Cuervito (C. Los Ángeles)</label>
+            </div>
+        </div>
+
+        <div class="carrera" style="border-left-color: #00ffcc;">
+            <div class="carrera-header" style="color: #00ffcc;"><span>Carrera 6 - 5:30 PM (Triple)</span> <span>50 Mts</span></div>
+            <div class="opciones">
+                <label class="opcion"><input type="radio" name="c6" value="El karma69" required> El karma69 (C. Rancho El Tuly)</label>
+                <label class="opcion"><input type="radio" name="c6" value="El Coronel"> El Coronel (C. Gera Cabanillas)</label>
+                <label class="opcion"><input type="radio" name="c6" value="La Dama de Negro"> La Dama de Negro (C. Los Ángeles)</label>
+            </div>
+        </div>
+
+        <div class="carrera">
+            <div class="carrera-header"><span>Carrera 7 - 6:00 PM</span> <span>150 Mts</span></div>
+            <div class="opciones">
+                <label class="opcion"><input type="radio" name="c7" value="El Tomatito" required> El Tomatito (C. Los Amigos)</label>
+                <label class="opcion"><input type="radio" name="c7" value="El Chuma"> El Chuma (C. Los Tunqueños)</label>
+            </div>
+        </div>
+
+        <div class="carrera">
+            <div class="carrera-header"><span>Carrera 8 - 6:30 PM</span> <span>150 Mts</span></div>
+            <div class="opciones">
+                <label class="opcion"><input type="radio" name="c8" value="La Tóxica" required> La Tóxica (C. CR)</label>
+                <label class="opcion"><input type="radio" name="c8" value="777"> 777 (C. Vaquero)</label>
+            </div>
+        </div>
+
+        <div class="carrera" style="border-left-color: #ffcc00;">
+            <div class="carrera-header" style="color: #ffcc00;"><span>Carrera 9 - 7:00 PM (A Pie)</span> <span>100 Mts</span></div>
+            <div class="opciones">
+                <label class="opcion"><input type="radio" name="c9" value="Cuadra Capomos" required> Cuadra Capomos</label>
+                <label class="opcion"><input type="radio" name="c9" value="Los Primos"> Los Primos</label>
+            </div>
+        </div>
+
+        <button type="button" onclick="enviarQuiniela()">Enviar Pronósticos por WhatsApp</button>
+    </form>
+</div>
+
+<script>
+    function enviarQuiniela() {
+        // --- CONFIGURACIÓN: Reemplaza con tu número de teléfono (con código de país) ---
+        // Ejemplo: "5216681234567" (52 para México, 1 si aplica, y los 10 dígitos)
+        const MI_TELEFONO = "526682488728"; 
+
+        const form = document.getElementById('quinielaForm');
+        if (!form.checkValidity()) {
+            alert('Por favor, ingresa tu nombre y selecciona un ganador para cada carrera.');
+            form.reportValidity();
+            return;
+        }
+
+        const nombre = document.getElementById('nombre').value;
+        
+        // Obtener ganadores seleccionados
+        const c1 = document.querySelector('input[name="c1"]:checked').value;
+        const c2 = document.querySelector('input[name="c2"]:checked').value;
+        const c3 = document.querySelector('input[name="c3"]:checked').value;
+        const c4 = document.querySelector('input[name="c4"]:checked').value;
+        const c5 = document.querySelector('input[name="c5"]:checked').value;
+        const c6 = document.querySelector('input[name="c6"]:checked').value;
+        const c7 = document.querySelector('input[name="c7"]:checked').value;
+        const c8 = document.querySelector('input[name="c8"]:checked').value;
+        const c9 = document.querySelector('input[name="c9"]:checked').value;
+
+        // Armar el mensaje de texto
+        let mensaje = `*QUINIELA TASTE TEHUECO*%0A`;
+        mensaje += `*Participante:* ${nombre}%0A%0A`;
+        mensaje += `*C1:* ${c1}%0A`;
+        mensaje += `*C2:* ${c2}%0A`;
+        mensaje += `*C3:* ${c3}%0A`;
+        mensaje += `*C4:* ${c4}%0A`;
+        mensaje += `*C5:* ${c5}%0A`;
+        mensaje += `*C6 (Triple):* ${c6}%0A`;
+        mensaje += `*C7:* ${c7}%0A`;
+        mensaje += `*C8:* ${c8}%0A`;
+        mensaje += `*C9 (A pie):* ${c9}%0A`;
+
+        // Crear enlace de WhatsApp de manera dinámica
+        const urlWhatsApp = `https://api.whatsapp.com/send?phone=${MI_TELEFONO}&text=${mensaje}`;
+        
+        // Abrir la aplicación de WhatsApp
+        window.open(urlWhatsApp, '_blank');
+    }
+</script>
+
+</body>
+</html>
+
+    <script src="/script.js"></script>
+  </body>
+
+</html>
